@@ -1,0 +1,30 @@
+{
+  "files": [
+    {
+      "arch": "x86_64",
+      "name": "ViceCity-0.1.0-linux-x86_64.tar.gz",
+      "os": "linux",
+      "sha256": "1bb9290c642728eda184ac5fc13c89dd242f8f7765593ba7a8bfc9a6ceff5475",
+      "size": 62010339,
+      "url": "https://raw.githubusercontent.com/helixn/vicecity-wallet/main/wallet/ViceCity-0.1.0-linux-x86_64.tar.gz"
+    },
+    {
+      "arch": "arm64",
+      "name": "ViceCity-0.1.0-macos-arm64.zip",
+      "os": "macos",
+      "sha256": "de99e6c90f4737bb3ffcc3057e33eddd24fbe3d765f3d71a3c0f545e4070cebb",
+      "size": 40662811,
+      "url": "https://raw.githubusercontent.com/helixn/vicecity-wallet/main/wallet/ViceCity-0.1.0-macos-arm64.zip"
+    },
+    {
+      "arch": "x86_64",
+      "name": "ViceCity-0.1.0-windows-x86_64.exe",
+      "os": "windows",
+      "sha256": "c0a5c7879cbe4c23fff4420bff4bb9d2e3dba6875afc628be1f54fcd539ad57f",
+      "size": 44776623,
+      "url": "https://raw.githubusercontent.com/helixn/vicecity-wallet/main/wallet/ViceCity-0.1.0-windows-x86_64.exe"
+    }
+  ],
+  "generated_at": "2026-12-18T12:29:08Z",
+  "version": "0.1.0"
+}
